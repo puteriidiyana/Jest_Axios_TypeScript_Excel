@@ -1,0 +1,149 @@
+{
+  "numFailedTestSuites": 0,
+  "numFailedTests": 0,
+  "numPassedTestSuites": 4,
+  "numPassedTests": 5,
+  "numPendingTestSuites": 0,
+  "numPendingTests": 0,
+  "numRuntimeErrorTestSuites": 0,
+  "numTodoTests": 0,
+  "numTotalTestSuites": 4,
+  "numTotalTests": 5,
+  "openHandles": [],
+  "snapshot": {
+    "added": 0,
+    "didUpdate": false,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0
+  },
+  "startTime": 1757059633708,
+  "success": true,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["GET /users"],
+          "duration": 125,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "GET /users should get a user by ID",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 3,
+          "retryReasons": [],
+          "startAt": 1757059636061,
+          "status": "passed",
+          "title": "should get a user by ID"
+        },
+        {
+          "ancestorTitles": ["GET /users"],
+          "duration": 67,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "GET /users should return 404 if user not found",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1757059636187,
+          "status": "passed",
+          "title": "should return 404 if user not found"
+        }
+      ],
+      "endTime": 1757059636255,
+      "message": "",
+      "name": "/Users/puteridiyana/Desktop/GitHub Project/Automated API Testing/Jest - Axios - TypeScript - Excel/src/tests/getUsers.spec.ts",
+      "startTime": 1757059634095,
+      "status": "passed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["PUT /users"],
+          "duration": 821,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "PUT /users should update a user successfully",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 3,
+          "retryReasons": [],
+          "startAt": 1757059636096,
+          "status": "passed",
+          "title": "should update a user successfully"
+        }
+      ],
+      "endTime": 1757059636918,
+      "message": "",
+      "name": "/Users/puteridiyana/Desktop/GitHub Project/Automated API Testing/Jest - Axios - TypeScript - Excel/src/tests/updateUser.spec.ts",
+      "startTime": 1757059634092,
+      "status": "passed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["POST /users"],
+          "duration": 811,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "POST /users should create a user successfully",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 3,
+          "retryReasons": [],
+          "startAt": 1757059636108,
+          "status": "passed",
+          "title": "should create a user successfully"
+        }
+      ],
+      "endTime": 1757059636919,
+      "message": "",
+      "name": "/Users/puteridiyana/Desktop/GitHub Project/Automated API Testing/Jest - Axios - TypeScript - Excel/src/tests/createUser.spec.ts",
+      "startTime": 1757059634095,
+      "status": "passed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["DELETE /users"],
+          "duration": 811,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "DELETE /users should delete a user successfully",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1757059636136,
+          "status": "passed",
+          "title": "should delete a user successfully"
+        }
+      ],
+      "endTime": 1757059636948,
+      "message": "",
+      "name": "/Users/puteridiyana/Desktop/GitHub Project/Automated API Testing/Jest - Axios - TypeScript - Excel/src/tests/deleteUser.spec.ts",
+      "startTime": 1757059634092,
+      "status": "passed",
+      "summary": ""
+    }
+  ],
+  "wasInterrupted": false
+}
